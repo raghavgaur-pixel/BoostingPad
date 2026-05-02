@@ -1,0 +1,4 @@
+name: BoostingPad
+version: '1.0-SNAPSHOT'
+main: com.raghavgaur.boostingPad.BoostingPad
+api-version: '1.21'
